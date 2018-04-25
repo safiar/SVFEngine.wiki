@@ -1,3 +1,2 @@
-Welcome to the SVFEngine wiki!
+Welcome to the SVF Game Engine wiki!
 
-Test page 1
