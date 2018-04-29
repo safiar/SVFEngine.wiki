@@ -7,6 +7,6 @@ Choose interested page at right side bar.
 -----------------------------------------------------------------------------
 Current game engine authors - 1 /25.04.2018/
 
-| Name : Role |
+| Name : _Role_ |
 
 Savenkov F. aka 'safiar' : _Creator_
