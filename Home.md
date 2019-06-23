@@ -1,11 +1,9 @@
-Welcome to the SVF Game Engine wiki!
-
-Here you will be introduced in main aspects of SVF Game Engine.
+Welcome to the SVFEngine wiki!
 
 Choose interested page at right side bar.
 
 -----------------------------------------------------------------------------
-Current game engine authors - 1 /25.04.2018/
+Current game engine authors - 1 /23.06.2019/
 
 | Name : _Role_ |
 
